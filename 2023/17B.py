@@ -2,7 +2,7 @@ import time, heapq, math
 start = time.time()
 i = open('17.txt').read()
 
-costs = [[int(y) for y in x] for x in i.split("\n")]
+costs = [[int(y) for y in x] for x in i.split("\n")] 
 rows, cols = len(costs), len(costs[0])
 states = {}
 
