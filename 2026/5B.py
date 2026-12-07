@@ -35,7 +35,7 @@ def backspaceButton(number,button):
 
 def chooseButton(number,button):
     out = 0
-    if re.search("\*",button): out = multiplyButton(number,button)
+    if re.search("\\*",button): out = multiplyButton(number,button)
     elif re.search("/",button): out = divideButton(number,button)
     elif re.search("->",button): out = mapButton(number,button)
     elif re.search("oct",button): out = octalButton(number,button)
