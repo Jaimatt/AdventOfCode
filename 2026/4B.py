@@ -26,7 +26,6 @@ def checkInstLength(barcode, l):
                 return False
     return True
 
-# Go through the barcodes...
 # try each possible instruction length...
 for i in range(len(barcode)):
     
