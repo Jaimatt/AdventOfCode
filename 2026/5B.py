@@ -55,11 +55,9 @@ def explore(number):
         reachable[num] = depth + 1
         q.append(num)
 
-while True:
-    if not q: break
+while q:
     num = q.popleft()
     explore(num)
-    
     
 print(sum(reachable.keys()))
 
