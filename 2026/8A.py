@@ -1,5 +1,5 @@
 import time
-start = time.time()
+_s = time.time()
 i = open('8_input.txt').read()
 
 code = i.split("\n")[0].split()[1]
@@ -14,4 +14,4 @@ while len(code) < start+length:
 
 print(code[start-1:start-1+length])
 
-print("--- %s ms ---" % ((time.time() - start)*1000))
+print("--- %s ms ---" % ((time.time() - _s)*1000))
